@@ -1,0 +1,34 @@
+{
+ "title": "A origem do cafezinho",
+ "takes": [
+  {"take": "T01_open", "lines": [
+   {"id": 1, "text": "Todo cafezinho no Brasil começa com uma viagem em 1727.",
+    "spoken": "Todo cafezinho no Brasil começa com uma viagem em mil setecentos e vinte e sete.",
+    "hero": "the title, set big; year counter", "typed": "A ORIGEM DO CAFEZINHO", "gap_after": 0.6}
+  ]},
+  {"take": "T02_journey", "lines": [
+   {"id": 2, "text": "O sargento Francisco de Melo Palheta foi enviado à Guiana Francesa.",
+    "spoken": "O sargento Francisco de Melo Palheta foi enviado à Guiana Francesa.",
+    "hero": "card CAIENA", "typed": "CAIENA"},
+   {"id": 3, "text": "Lá, as sementes de café eram guardadas a sete chaves.",
+    "spoken": "Lá, as sementes de café eram guardadas a sete chaves.",
+    "hero": "card PROIBIDO", "typed": "PROIBIDO"},
+   {"id": 4, "text": "Diz a lenda que ele saiu com mudas escondidas num buquê de flores.",
+    "spoken": "Diz a lenda que ele saiu com mudas escondidas num buquê de flores.",
+    "hero": "card O BUQUÊ", "typed": "O BUQUÊ"},
+   {"id": 5, "text": "As mudas chegaram a Belém do Pará, e o café tomou o país.",
+    "spoken": "As mudas chegaram a Belém do Pará, e o café tomou o país.",
+    "hero": "card BELÉM", "typed": "BELÉM"}
+  ]},
+  {"take": "T03_close", "lines": [
+   {"id": 6, "text": "Hoje, o Brasil é o maior produtor de café do mundo.",
+    "spoken": "Hoje, o Brasil é o maior produtor de café do mundo.",
+    "hero": "pull back: the whole journey, Nº 1", "typed": "Nº 1"}
+  ]}
+ ],
+ "fact_notes": [
+  "1727: Palheta sent from Belém to French Guiana (Cayenne) on a border mission; brought coffee seedlings back to Pará. Widely cited (Embrapa Café, Museu do Café).",
+  "Bouquet from the governor's wife is a legend; framed as 'Diz a lenda'.",
+  "Brazil has been the world's largest coffee producer since the 19th century (ICO data)."
+ ]
+}
