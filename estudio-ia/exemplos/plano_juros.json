@@ -1,0 +1,29 @@
+{
+  "titulo": "R$ 100 por mês durante 30 anos: quanto vira?",
+  "cenas": [
+    {"narracao": "Cem reais por mês. Durante trinta anos. Quanto isso vira?",
+     "visual": {"tipo": "texto_cinetico", "linhas": [
+        {"texto": "R$ 100 por mês", "cor": "texto", "tamanho": 150, "gatilho": "Cem"},
+        {"texto": "30 anos", "cor": "destaque", "tamanho": 190, "gatilho": "trinta"},
+        {"texto": "Quanto vira?", "cor": "primaria", "tamanho": 125, "gatilho": "Quanto", "tremer": true}]}},
+    {"narracao": "Investindo a um por cento ao mês, em dez anos você teria vinte e três mil reais. Em vinte anos, quase cem mil. E em trinta anos... trezentos e quarenta e nove mil reais.",
+     "visual": {"tipo": "grafico_linha", "titulo": "R$ 100/mês · 1% ao mês", "prefixo": "R$ ",
+        "pontos": "JUROS", "linha_base": "INVESTIDO",
+        "rotulos_x": {"120": "10 anos", "240": "20 anos", "360": "30 anos"},
+        "marcadores": [
+          {"indice": 120, "rotulo": "R$ 23 mil", "gatilho": "vinte e três"},
+          {"indice": 240, "rotulo": "R$ 98,9 mil", "gatilho": "quase cem"},
+          {"indice": 360, "rotulo": "R$ 349 mil", "gatilho": "trezentos e quarenta"}],
+        "impacto": true, "transicao": "zoom"}},
+    {"narracao": "Mas olha o detalhe: do seu bolso saíram só trinta e seis mil. O resto, mais de trezentos mil, são juros.",
+     "visual": {"tipo": "grade_proporcao", "titulo": "R$ 349 mil", "subtitulo": "de onde veio esse dinheiro?",
+        "grupos": [
+          {"rotulo": "Do seu bolso: R$ 36 mil", "quantidade": 10, "cor": "#6EA0FF", "gatilho": "do seu bolso"},
+          {"rotulo": "Juros: R$ 313 mil", "quantidade": 90, "cor": "#FFC94D", "gatilho": "O resto"}]}},
+    {"narracao": "O tempo é o seu maior sócio.",
+     "visual": {"tipo": "texto_cinetico", "linhas": [
+        {"texto": "O tempo", "cor": "texto", "tamanho": 170, "gatilho": "tempo"},
+        {"texto": "é o seu", "cor": "texto_suave", "tamanho": 120, "gatilho": "é"},
+        {"texto": "maior sócio.", "cor": "destaque", "tamanho": 150, "gatilho": "maior"}]}}
+  ]
+}

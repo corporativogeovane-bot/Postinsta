@@ -1,0 +1,6 @@
+.venv/
+projetos/
+dados_locais/
+.env
+__pycache__/
+*.pyc
