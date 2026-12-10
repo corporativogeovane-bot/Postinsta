@@ -4,3 +4,8 @@ dados_locais/
 .env
 __pycache__/
 *.pyc
+config.toml
+biblioteca/*
+!biblioteca/LEIA-ME.txt
+vozes/*
+!vozes/LEIA-ME.txt

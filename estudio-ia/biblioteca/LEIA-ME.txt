@@ -1,0 +1,4 @@
+Coloque aqui suas imagens e vídeos próprios. Para cada arquivo, crie ao lado um
+<arquivo>.licenca.json, por exemplo foto.jpg.licenca.json:
+{"licenca": "propria", "autor": "Seu nome", "fonte": "arquivo pessoal", "tags": ["cidade", "noite"]}
+Arquivos sem esse registro não são usados.

@@ -1,0 +1,3 @@
+Banco de vozes autorizadas do Chatterbox. Adicione com:
+  python -m estudio voz adicionar minha_voz.wav --nome narrador --dono "Nome da pessoa" --autorizacao "como e quando autorizou"
+Só use vozes suas ou de quem autorizou por escrito.

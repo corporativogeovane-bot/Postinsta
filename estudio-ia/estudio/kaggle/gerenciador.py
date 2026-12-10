@@ -86,6 +86,9 @@ class GerenciadorKaggle:
         if self._api is None:
             token = self.cfg.credencial("kaggle_token")
             usuario, chave = self.cfg.credencial("kaggle_usuario"), self.cfg.credencial("kaggle_chave")
+            if not token and not (usuario and chave):
+                raise ErroKaggle("Credenciais do Kaggle não configuradas. Informe o token da API (kaggle.com/settings/api) "
+                                 "em Configurações de APIs ou com: python -m estudio credencial definir kaggle_token")
             if token:
                 os.environ["KAGGLE_API_TOKEN"] = token
             if usuario and chave:
@@ -95,7 +98,7 @@ class GerenciadorKaggle:
             api = KaggleApi()
             try:
                 api.authenticate()
-            except Exception as e:
+            except (Exception, SystemExit) as e:  # a biblioteca do Kaggle chama exit() quando falha
                 raise ErroKaggle("Não foi possível autenticar no Kaggle. Informe o token da API em Configurações de APIs. "
                                  + mascarar(str(e), token, chave)) from None
             self._api = api

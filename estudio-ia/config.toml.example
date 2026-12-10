@@ -1,0 +1,44 @@
+# Copie para config.toml e ajuste. NÃO coloque chaves aqui: use
+#   python -m estudio credencial definir openai
+# (fica no Gerenciador de Credenciais do Windows).
+
+[openai]
+modelo = "gpt-5.4-mini"           # troque quando quiser; vale para todas as etapas
+modelo_pesquisa = "gpt-5.4-mini"
+pesquisa_na_web = true
+esforco_raciocinio = "low"
+
+# Preço em US$ por 1 milhão de tokens (confira na página de preços da OpenAI).
+[openai.precos."gpt-5.4-mini"]
+entrada = 0.0
+entrada_cache = 0.0
+saida = 0.0
+
+[limites]
+gasto_diario_usd = 2.0
+tokens_diarios = 2000000
+
+[video]
+formato = "9:16"
+fps = 30
+codificador = "auto"     # auto = tenta AMD (h264_amf) e cai para CPU (libx264)
+previa_antes_de_exportar = true
+
+[legendas]
+usar_whisper = true
+modelo_whisper = "small"
+
+[kaggle]
+acelerador = "NvidiaTeslaT4"
+reserva_cota_horas = 2.0   # não usa as últimas horas da cota semanal
+tempo_maximo_min = 120
+
+[narracao]
+provedor = "kaggle_chatterbox"   # ou "edge_tts"
+reserva = "edge_tts"
+voz_reserva = "pt-BR-AntonioNeural"
+
+[midia]
+provedores = ["pexels", "pixabay", "local"]
+pasta_local = "biblioteca"
+evitar_repetir_dias = 30
