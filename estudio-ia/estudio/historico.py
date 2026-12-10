@@ -24,6 +24,9 @@ def similaridade(a: str, b: str) -> float:
     if not ka or not kb:
         return 0.0
     jaccard = len(ka & kb) / len(ka | kb)
+    # um tema curto totalmente contido em outro também é repetição ("guepardo velocidade" x "a velocidade do guepardo na savana")
+    contido = len(ka & kb) / min(len(ka), len(kb)) if min(len(ka), len(kb)) >= 2 else 0.0
+    jaccard = max(jaccard, contido * 0.85)
     seq = difflib.SequenceMatcher(None, chave_assunto(a), chave_assunto(b)).ratio()
     return max(jaccard, seq * 0.9)
 
@@ -54,7 +57,7 @@ class Historico:
     def parecidos(self, tema: str, perfil: str = "", nicho: str = "", limiar: float = 0.6) -> list[tuple[float, dict]]:
         res = []
         for r in self.recentes(perfil, nicho, 500):
-            s = similaridade(tema, (r["tema"] or "") + " " + (r["titulo"] or ""))
+            s = max(similaridade(tema, r["tema"] or ""), similaridade(tema, r["titulo"] or ""))
             if s >= limiar:
                 res.append((round(s, 2), r))
         return sorted(res, key=lambda x: -x[0])
