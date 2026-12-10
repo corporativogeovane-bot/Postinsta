@@ -1,0 +1,9 @@
+nome: Ciência e universo
+tom: maravilhado, claro, didático
+# tipos de cena preferidos (o roteirista usa mais estes)
+cenas_preferidas: [comparacao_tamanho, contador, midia]
+# estilo das imagens geradas por IA (veja estilos em estudio/dados/estilos.yaml)
+estilo_visual: cientifico
+clima_musica: misterio
+regras:
+  - Explique escalas com comparações do dia a dia.

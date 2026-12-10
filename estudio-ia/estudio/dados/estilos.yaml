@@ -1,0 +1,9 @@
+# Estilos para prompts de imagem/vídeo por IA. O texto é adicionado ao prompt de cada cena.
+documentario_cinematografico: "cinematic documentary still, natural light, shallow depth of field, 35mm film look, rich but realistic colors"
+realista: "photorealistic, natural lighting, high detail, sharp focus"
+historico: "historically accurate scene, period clothing and architecture, painterly cinematic lighting, muted earthy palette"
+biblico: "epic biblical scene, ancient Middle East setting, historically plausible clothing, dramatic golden-hour light, reverent mood"
+cientifico: "scientific visualization, clean, accurate proportions, dark background, soft glow, educational"
+animacao_3d: "stylized 3D animation render, soft global illumination, vibrant colors, clean shapes"
+educativo: "clear educational illustration, simple composition, friendly colors, uncluttered background"
+noticias_financeiras: "modern financial news visual, clean corporate look, subtle blue and green tones, abstract data elements"

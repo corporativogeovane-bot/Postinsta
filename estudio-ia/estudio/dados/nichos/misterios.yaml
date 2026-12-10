@@ -1,0 +1,9 @@
+nome: Mistérios e curiosidades
+tom: intrigante, mas honesto
+# tipos de cena preferidos (o roteirista usa mais estes)
+cenas_preferidas: [texto_cinetico, midia, linha_do_tempo]
+# estilo das imagens geradas por IA (veja estilos em estudio/dados/estilos.yaml)
+estilo_visual: documentario_cinematografico
+clima_musica: misterio
+regras:
+  - Separe claramente o que é comprovado do que é especulação.

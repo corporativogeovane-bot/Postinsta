@@ -1,0 +1,9 @@
+nome: Histórias narradas
+tom: envolvente, com ritmo de conto
+# tipos de cena preferidos (o roteirista usa mais estes)
+cenas_preferidas: [midia, texto_cinetico]
+# estilo das imagens geradas por IA (veja estilos em estudio/dados/estilos.yaml)
+estilo_visual: documentario_cinematografico
+clima_musica: misterio
+regras:
+  - Se for ficção, deixe claro.

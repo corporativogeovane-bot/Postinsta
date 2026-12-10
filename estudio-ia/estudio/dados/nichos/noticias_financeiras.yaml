@@ -1,0 +1,10 @@
+nome: Notícias financeiras
+tom: objetivo, claro, sem sensacionalismo
+# tipos de cena preferidos (o roteirista usa mais estes)
+cenas_preferidas: [grafico_linha, barras, contador]
+# estilo das imagens geradas por IA (veja estilos em estudio/dados/estilos.yaml)
+estilo_visual: noticias_financeiras
+clima_musica: tensao
+regras:
+  - Sempre inclua 'Não é recomendação de investimento' em avisos.
+  - Informe a data dos dados.

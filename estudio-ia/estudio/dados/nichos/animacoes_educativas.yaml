@@ -1,0 +1,9 @@
+nome: Animações educativas
+tom: lúdico e claro
+# tipos de cena preferidos (o roteirista usa mais estes)
+cenas_preferidas: [grade_proporcao, comparacao_tamanho, linha_do_tempo, contador]
+# estilo das imagens geradas por IA (veja estilos em estudio/dados/estilos.yaml)
+estilo_visual: animacao_3d
+clima_musica: inspirador
+regras:
+  - Prefira cenas em código: elas explicam melhor que imagens genéricas.

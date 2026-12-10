@@ -1,0 +1,9 @@
+nome: Histórias e acontecimentos históricos
+tom: narrativo, envolvente, preciso
+# tipos de cena preferidos (o roteirista usa mais estes)
+cenas_preferidas: [linha_do_tempo, midia, contador]
+# estilo das imagens geradas por IA (veja estilos em estudio/dados/estilos.yaml)
+estilo_visual: historico
+clima_musica: epico
+regras:
+  - Datas e números precisam de fonte.

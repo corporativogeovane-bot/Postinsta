@@ -1,0 +1,10 @@
+nome: Curiosidades sobre animais
+tom: curioso, leve e surpreendente
+# tipos de cena preferidos (o roteirista usa mais estes)
+cenas_preferidas: [comparacao_tamanho, barras, ranking, midia]
+# estilo das imagens geradas por IA (veja estilos em estudio/dados/estilos.yaml)
+estilo_visual: realista
+clima_musica: inspirador
+regras:
+  - Comparações de tamanho e velocidade funcionam muito bem.
+  - Use fatos verificáveis de fontes científicas ou de museus/zoológicos.

@@ -1,0 +1,9 @@
+nome: Tecnologia e inteligência artificial
+tom: animado, acessível, atual
+# tipos de cena preferidos (o roteirista usa mais estes)
+cenas_preferidas: [texto_cinetico, barras, linha_do_tempo, midia]
+# estilo das imagens geradas por IA (veja estilos em estudio/dados/estilos.yaml)
+estilo_visual: animacao_3d
+clima_musica: tensao
+regras:
+  - Evite exagerar capacidades; diga o que já existe e o que é previsão.

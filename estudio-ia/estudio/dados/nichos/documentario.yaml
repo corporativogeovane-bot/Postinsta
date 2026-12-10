@@ -1,0 +1,9 @@
+nome: Documentários curtos
+tom: sóbrio, narrativo, cinematográfico
+# tipos de cena preferidos (o roteirista usa mais estes)
+cenas_preferidas: [midia, linha_do_tempo, texto_cinetico]
+# estilo das imagens geradas por IA (veja estilos em estudio/dados/estilos.yaml)
+estilo_visual: documentario_cinematografico
+clima_musica: epico
+regras:
+  - Conte como uma história com começo, virada e fim.

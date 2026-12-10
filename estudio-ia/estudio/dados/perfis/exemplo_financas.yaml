@@ -1,0 +1,21 @@
+# Perfil de canal. Copie este arquivo para criar outro canal.
+nome_canal: Juros & Tempo
+nicho: noticias_financeiras
+idioma: pt-BR
+voz: chatterbox:minha_voz        # nome de uma voz do banco de vozes autorizadas
+expressividade: 0.5              # 0 = neutra, 1 = muito expressiva (Chatterbox "exaggeration")
+duracao_segundos: 40
+videos_por_dia: 1
+formatos: ["9:16"]
+fonte_midia_preferida: codigo    # codigo | banco | imagem_ia | video_ia | hibrido
+gasto_maximo_diario_usd: 1.0
+usar_kaggle: true
+tema_visual:
+  nome_canal: JUROS & TEMPO
+  primaria: "#2EE59D"
+  destaque: "#FFC94D"
+  secundaria: "#6EA0FF"
+  fundo_topo: "#10162E"
+  fundo_base: "#050710"
+legenda:
+  palavras_por_vez: 3

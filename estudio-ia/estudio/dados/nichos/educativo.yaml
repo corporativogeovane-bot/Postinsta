@@ -1,0 +1,9 @@
+nome: Conteúdo educativo
+tom: didático e direto
+# tipos de cena preferidos (o roteirista usa mais estes)
+cenas_preferidas: [grade_proporcao, barras, linha_do_tempo, texto_cinetico]
+# estilo das imagens geradas por IA (veja estilos em estudio/dados/estilos.yaml)
+estilo_visual: educativo
+clima_musica: inspirador
+regras:
+  - Uma ideia central por vídeo.

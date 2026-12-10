@@ -1,0 +1,10 @@
+nome: Marketing de afiliados
+tom: honesto, útil, comparativo
+# tipos de cena preferidos (o roteirista usa mais estes)
+cenas_preferidas: [barras, ranking, comparacao_tamanho]
+# estilo das imagens geradas por IA (veja estilos em estudio/dados/estilos.yaml)
+estilo_visual: realista
+clima_musica: inspirador
+regras:
+  - Inclua aviso de link de afiliado na descrição.
+  - Não faça promessas de resultado.

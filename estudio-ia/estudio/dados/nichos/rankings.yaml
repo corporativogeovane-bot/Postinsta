@@ -1,0 +1,9 @@
+nome: Rankings e comparativos
+tom: dinâmico, com suspense até o 1º lugar
+# tipos de cena preferidos (o roteirista usa mais estes)
+cenas_preferidas: [ranking, barras, comparacao_tamanho]
+# estilo das imagens geradas por IA (veja estilos em estudio/dados/estilos.yaml)
+estilo_visual: educativo
+clima_musica: tensao
+regras:
+  - Explique o critério do ranking.

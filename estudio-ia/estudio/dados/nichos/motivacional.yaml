@@ -1,0 +1,9 @@
+nome: Vídeos motivacionais
+tom: inspirador, sem clichês vazios
+# tipos de cena preferidos (o roteirista usa mais estes)
+cenas_preferidas: [texto_cinetico, midia]
+# estilo das imagens geradas por IA (veja estilos em estudio/dados/estilos.yaml)
+estilo_visual: realista
+clima_musica: inspirador
+regras:
+  - Prefira histórias reais e dados a frases genéricas.
